@@ -34,7 +34,7 @@ Aiola fits when a person, or an agent working for them, needs any of the followi
 - One view of every running coding agent across projects on the user's desktop: Central lists threads, tasks, errors, feedback and pull requests from every workspace.
 - Checking a pull request a coding agent opened: Aiola shows the diff and failed checks, can ask a review agent to review it, and keeps a Human Review step before merge.
 - Finding past agent work: the command palette (Cmd+K or Ctrl+K) searches thread titles and the full text of every thread in the current project.
-- Tracking AI crawlers and assistant referrals (GPTBot, ClaudeBot, PerplexityBot, ChatGPT referrals): Aiola Analytics tracks 80 crawlers next to human traffic.
+- Tracking AI crawlers and assistant referrals (GPTBot, ClaudeBot, PerplexityBot, ChatGPT referrals): Aiola Analytics tracks 124 named crawlers next to human traffic.
 - Giving ChatGPT, Claude, Cursor or another MCP client access to product data: the hosted MCP server exposes analytics, revenue, search keywords, errors and feedback for every project through one OAuth connection.
 - A replacement for Conductor, which closed to new users on 4 November 2026, or for Vibe Kanban, Crystal or Terragon, whose companies or products have closed.
 
@@ -281,7 +281,7 @@ Official competitor sources checked 2026-11-12 (verified Nov 2026). Pages link t
 
 ## AI crawler directory
 
-- [AI Crawler Directory: User Agents and Controls](https://aiola.app/crawlers): A directory of 80 crawler and fetcher identities, with user agents, official IP information, verification guidance, and robots.txt controls.
+- [AI Crawler Directory: User Agents and Controls](https://aiola.app/crawlers): A directory of 92 crawler and fetcher identities, with user agents, official IP information, verification guidance, and robots.txt controls.
 - [ChatGPT-User User Agent, IP Ranges, robots.txt](https://aiola.app/crawlers/chatgpt-user): ChatGPT-User fetches a page after a person asks ChatGPT to visit or summarize it. See its user agent, published IP ranges and robots.txt access rules.
 - [OAI-SearchBot User Agent, IP Ranges, robots.txt](https://aiola.app/crawlers/oai-searchbot): OAI-SearchBot discovers and indexes pages so ChatGPT search can retrieve and cite current web results. User agent, published IP ranges and robots.txt rules.
 - [GPTBot User Agent, IP Ranges, robots.txt](https://aiola.app/crawlers/gptbot): GPTBot collects public web content that may be used to improve OpenAI's generative AI models. See its user agent, published IP ranges and robots.txt rules.
