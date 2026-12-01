@@ -5,8 +5,8 @@ Compare coding agents, editors and product tools on the [live comparisons hub](h
 Facts checked against official sources on 2026-11-12; the live pages have the evidence.
 
 - [Aiola vs Claude Code](https://aiola.app/comparisons/claude): Aiola runs Claude Code next to errors, feedback and GitHub. See what the Claude desktop app covers.
-- [Aiola vs Codex](https://aiola.app/comparisons/codex): Aiola runs Codex beside five other providers in one app. See what the Codex app covers.
-- [Aiola vs Cursor](https://aiola.app/comparisons/cursor): Aiola brings coding agents and product support into one app. Cursor is an AI code editor. See where each fits.
+- [Aiola vs Codex](https://aiola.app/comparisons/codex): Aiola runs Codex beside four other providers in one app. See what the Codex app covers.
+- [Aiola vs Grok Build](https://aiola.app/comparisons/cursor): Aiola brings coding agents and product support into one app. Grok Build (formerly Cursor) is an AI code editor and agent platform. See where each fits.
 - [Aiola vs VS Code](https://aiola.app/comparisons/vscode): Aiola puts agents next to errors and analytics. VS Code is a general editor with extensions.
 - [Aiola vs Warp](https://aiola.app/comparisons/warp): Aiola keeps agent threads, diffs and tasks in one app. Warp is a terminal with agent features.
 - [Aiola vs Nimbalyst](https://aiola.app/comparisons/nimbalyst): Two desktop apps for coding agents. See which features and platforms each one covers.
@@ -14,7 +14,7 @@ Facts checked against official sources on 2026-11-12; the live pages have the ev
 - [Conductor alternative](https://aiola.app/alternatives/conductor): Conductor closed to new users November 4, 2026. Aiola gives agents production context on macOS and Windows.
 - [Crystal alternative](https://aiola.app/alternatives/crystal): Aiola brings coding agents, errors, feedback and analytics into one app across your products.
 - [Omnara alternative](https://aiola.app/alternatives/omnara): Aiola keeps agents and their work on your machine. Omnara is an open-source managed-agent platform.
-- [opcode alternative](https://aiola.app/alternatives/opcode): Aiola runs six providers in one app. opcode is an open-source GUI for Claude Code.
+- [opcode alternative](https://aiola.app/alternatives/opcode): Aiola runs five providers in one app. opcode is an open-source GUI for Claude Code.
 - [Terragon alternative](https://aiola.app/alternatives/terragon): Aiola runs scheduled agent jobs on your own machine and subscriptions.
 - [Vibe Kanban alternative](https://aiola.app/alternatives/vibe-kanban): Aiola is a desktop app with tasks, threads and analytics. Vibe Kanban is an open-source agent kanban.
 - [Linear alternative](https://aiola.app/alternatives/linear): Aiola Tasks gives every task its own coding agent and a pull request. Linear is stronger for team planning.

@@ -1,8 +1,8 @@
 # Aiola: everything your coding agents need, in one app
 
-![Aiola: everything your coding agents need in one app. Production errors, user feedback, analytics, GitHub and tasks beside Claude Code, Codex, Cursor, Grok CLI, OpenCode and Antigravity on Mac, Windows, iPhone, iPad and Android](./og-image.png)
+![Aiola: everything your coding agents need in one app. Production errors, user feedback, analytics, GitHub and tasks beside Claude Code, Codex, Grok Build (formerly Cursor and Grok CLI), OpenCode and Antigravity on Mac, Windows, iPhone, iPad and Android](./og-image.png)
 
-One app to build, run and support your products; gives coding agents production errors, user feedback, analytics, GitHub issues and tasks; runs Claude Code, Codex, Cursor, Grok CLI, OpenCode and Antigravity on your own subscriptions; Mac, Windows, iPhone, iPad and Android.
+One app to build, run and support your products; gives coding agents production errors, user feedback, analytics, GitHub issues and tasks; runs Claude Code, Codex, Grok Build, OpenCode and Antigravity on your own subscriptions; Mac, Windows, iPhone, iPad and Android.
 
 [aiola.app](https://aiola.app/) · [Download](https://aiola.app/download) · [Pricing](https://aiola.app/pricing) · [Docs](https://docs.aiola.app/) · [llms.txt](https://aiola.app/llms.txt)
 
@@ -41,12 +41,11 @@ Usage shows the limits providers report, rather than spend in money.
 
 ## Run your agents
 
-Run six providers on your own accounts and subscriptions:
+Run five providers on your own accounts and subscriptions:
 
 - Claude Code
 - Codex
-- Cursor
-- Grok CLI
+- Grok Build
 - OpenCode
 - Antigravity
 
@@ -54,8 +53,8 @@ Aiola does not resell models, proxy model traffic or add token markup.
 OpenCode uses the model access you configure in OpenCode.
 Available models follow each installed CLI version and account.
 
-Cursor and Antigravity sign in inside Aiola, in Central Settings under Providers.
-Claude Code, Codex, Grok CLI and OpenCode sign in through their own CLI.
+Grok Build and Antigravity sign in inside Aiola, in Central Settings under Providers.
+Claude Code, Codex and OpenCode sign in through their own CLI.
 
 [Threads](https://aiola.app/product/threads) keep the agent conversation, context and changes together.
 Run threads side by side in Split or Canvas, with terminals and diffs beside them.
@@ -115,7 +114,7 @@ The [documentation](https://docs.aiola.app/) covers setup.
 
 ## Pricing
 
-Free download. Pro starts at $24/month for 100k analytics events and adds hosted services for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback and hosted MCP. GUI Lifetime is a one-time payment for the full local desktop app (all six CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, notes, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services. See [Pricing](https://aiola.app/pricing).
+Free download. Pro starts at $24/month for 100k analytics events and adds hosted services for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback and hosted MCP. GUI Lifetime is a one-time payment for the full local desktop app (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, notes, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services. See [Pricing](https://aiola.app/pricing).
 
 ## When Aiola is not the right fit
 
@@ -132,7 +131,7 @@ Browse the [comparisons hub](https://aiola.app/comparisons) for dated facts and 
 
 - [Aiola vs Claude Code](https://aiola.app/comparisons/claude)
 - [Aiola vs Codex](https://aiola.app/comparisons/codex)
-- [Aiola vs Cursor](https://aiola.app/comparisons/cursor)
+- [Aiola vs Grok Build](https://aiola.app/comparisons/cursor)
 - [Aiola vs VS Code](https://aiola.app/comparisons/vscode)
 - [Aiola vs Warp](https://aiola.app/comparisons/warp)
 - [Aiola vs Nimbalyst](https://aiola.app/comparisons/nimbalyst)

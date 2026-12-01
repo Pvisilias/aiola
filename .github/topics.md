@@ -27,7 +27,7 @@ web-analytics
 
 These topics describe how people use Aiola:
 
-- Run Claude Code, Codex, Cursor, Grok CLI, OpenCode and Antigravity on their own accounts.
+- Run Claude Code, Codex, Grok Build (formerly Cursor and Grok CLI), OpenCode and Antigravity on their own accounts.
 - Give coding agents production errors, user feedback and website analytics.
 - Track AI crawlers beside traffic, funnels, Stripe revenue and search keywords.
 - Run agents across projects with tasks, worktrees and scheduled automations.
