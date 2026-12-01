@@ -23,3 +23,5 @@ Facts checked against official sources on 2026-11-12; the live pages have the ev
 - [PostHog alternative](https://aiola.app/alternatives/posthog): Aiola runs your own coding subscriptions beside analytics and errors. PostHog is stronger for replay and experiments.
 - [Plausible Analytics alternative](https://aiola.app/alternatives/plausible): Aiola Analytics sits beside coding agents, errors and feedback. Plausible is stronger for cookieless, EU-hosted analytics.
 - [Google Analytics 4 alternative](https://aiola.app/alternatives/google-analytics): Aiola Analytics sits beside coding agents, errors and feedback. Google Analytics 4 is stronger for advertising data.
+
+Aiola Analytics includes refund and engagement metric charts, five-year event retention, server-side crawler tracking and hosted MCP access.

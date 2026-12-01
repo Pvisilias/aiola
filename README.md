@@ -26,12 +26,14 @@ Each project has its own workspace, and Central brings projects into one view.
 - [App Logs](https://aiola.app/product/app-logs): Production errors grouped with stack traces, breadcrumbs and event details; Fix it sends an issue to a coding agent.
 - [Feedback](https://aiola.app/product/feedback): In-app bug reports and feature requests land in one inbox per project and can go straight to an agent.
 - [Analytics](https://aiola.app/product/analytics): Traffic, funnels, Stripe revenue, search keywords and AI crawlers beside the code for every project.
+  Charts include sessions, refunds, conversion rate, revenue per visitor, bounce rate and average session duration. Events and crawler requests are retained for five years.
 - [GitHub](https://aiola.app/product/github): Issues, pull requests, agent reviews and failed-check fixes using your own GitHub CLI sign-in.
 - [Tasks](https://aiola.app/product/tasks): A board or list with one agent and thread per task, a Human Review step and a pull request at the end.
 - [Automations](https://aiola.app/product/automations): Save a prompt, schedule agent runs and review each run in its own thread.
 - [Notebook](https://aiola.app/product/notebook): Plans, notes and todos that agents can read beside their threads.
 - [Calendar](https://aiola.app/product/calendar): Scheduled tasks and upcoming automation runs per project or across projects in Central.
 - [Hosted MCP](https://aiola.app/product/mcp): Let compatible assistants read analytics, revenue, search keywords, errors and feedback through one OAuth connection.
+  Overview revenue and previous-period revenue use the project's display currency and saved timezone. ChatGPT and Claude can display the MCP Apps panel.
 - [Usage](https://aiola.app/product/usage): Provider quotas and reset times, model visibility and your Analytics event allowance.
 
 Hosted Analytics, App Logs, Feedback and MCP are part of Pro.
