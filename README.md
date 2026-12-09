@@ -80,18 +80,21 @@ The phone and tablet app is a full remote for the desktop:
 
 From your phone or tablet you can:
 
-- Start threads and run several agents.
-- Use terminals and review diffs.
-- Commit and push changes.
-- Open pull requests and check usage limits.
+- Start threads in any project, approve tool calls and steer agents.
+- Open an App Log or a feedback report and tap Fix it.
+- Check Analytics, the Live globe and AI crawler traffic.
+- Review and merge pull requests, and move tasks on the board.
+- Use terminals, preview your dev server, review diffs, commit and push.
+- Edit Notebook plans and to-dos, and see Calendar and Automations.
 
 The desktop must stay on and awake.
 The paired device connects directly over LAN or Tailscale.
 Repositories and agent processes remain on the desktop.
 Optional push notifications use notification delivery services.
+Supported iPhones show agent progress in Live Activities.
 
 iPhone and iPad require iOS or iPadOS 16.4 or later.
-Analytics, App Logs, Tasks, Feedback and Notebook stay in the desktop app.
+Creating automations, saved agents and skills stays in the desktop app.
 
 See [Aiola for Mobile](https://aiola.app/aiola-for-mobile),
 [Aiola for iPhone and iPad](https://aiola.app/aiola-for-ios) and
