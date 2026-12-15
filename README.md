@@ -30,7 +30,7 @@ Each project has its own workspace, and Central brings projects into one view.
 - [GitHub](https://aiola.app/product/github): Issues, pull requests, agent reviews and failed-check fixes using your own GitHub CLI sign-in.
 - [Tasks](https://aiola.app/product/tasks): A board or list with one agent and thread per task, a Human Review step and a pull request at the end.
 - [Automations](https://aiola.app/product/automations): Save a prompt, schedule agent runs and review each run in its own thread.
-- [Notebook](https://aiola.app/product/notebook): Plans, notes and todos that agents can read beside their threads.
+- [Notebook](https://aiola.app/product/notebook): Plans your agents can read and write, with folders, pins and ten templates.
 - [Calendar](https://aiola.app/product/calendar): Scheduled tasks and upcoming automation runs per project or across projects in Central.
 - [Hosted MCP](https://aiola.app/product/mcp): Let compatible assistants read analytics, revenue, search keywords, errors and feedback through one OAuth connection.
   Overview revenue and previous-period revenue use the project's display currency and saved timezone. ChatGPT and Claude can display the MCP Apps panel.
@@ -85,7 +85,7 @@ From your phone or tablet you can:
 - Check Analytics, the Live globe and AI crawler traffic.
 - Review and merge pull requests, and move tasks on the board.
 - Use terminals, preview your dev server, review diffs, commit and push.
-- Edit Notebook plans and to-dos, and see Calendar and Automations.
+- Write and edit Notebook plans, and see Calendar and Automations.
 
 The desktop must stay on and awake.
 The paired device connects directly over LAN or Tailscale.
@@ -117,7 +117,7 @@ The [documentation](https://docs.aiola.app/) covers setup.
 
 ## Pricing
 
-Free download. Pro starts at $24/month for 100k analytics events and adds hosted services for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback and hosted MCP. GUI Lifetime is a one-time payment for the full local desktop app (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, notes, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services. See [Pricing](https://aiola.app/pricing).
+Free download. Pro starts at $24/month for 100k analytics events and adds hosted services for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback and hosted MCP. GUI Lifetime is a one-time payment for the full local desktop app (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, Notebook plans, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services. See [Pricing](https://aiola.app/pricing).
 
 ## When Aiola is not the right fit
 
