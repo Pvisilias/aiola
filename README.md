@@ -27,7 +27,7 @@ Each project has its own workspace, and Central brings projects into one view.
 - [Feedback](https://aiola.app/product/feedback): In-app bug reports and feature requests land in one inbox per project and can go straight to an agent.
 - [Analytics](https://aiola.app/product/analytics): Traffic, funnels, Stripe revenue, search keywords and AI crawlers beside the code for every project.
   Charts include sessions, refunds, conversion rate, revenue per visitor, bounce rate and average session duration. Events and crawler requests are retained for five years.
-- [GitHub](https://aiola.app/product/github): Issues, pull requests, agent reviews and failed-check fixes using your own GitHub CLI sign-in.
+- [Repo](https://aiola.app/product/github): GitHub issues, pull requests, agent reviews and failed-check fixes using your own GitHub CLI sign-in.
 - [Tasks](https://aiola.app/product/tasks): A board or list with one agent and thread per task, a Human Review step and a pull request at the end.
 - [Automations](https://aiola.app/product/automations): Save a prompt, schedule agent runs and review each run in its own thread.
 - [Notebook](https://aiola.app/product/notebook): Plans your agents can read and write, with folders, pins and ten templates.
@@ -58,11 +58,14 @@ Claude Code, Codex and OpenCode sign in through their own CLI.
 
 [Threads](https://aiola.app/product/threads) keep the agent conversation, context and changes together.
 Run threads side by side in Split or Canvas, with terminals and diffs beside them.
+The side panel opens Review, Files, Browser, Terminal, Repo, App Logs, Feedback, Notebook and Tasks as tabs beside every thread.
+Drag an error, report, issue, pull request, task or plan onto the chat, or click Add to chat, and your agent gets the details.
 Choose a local copy or a Git worktree for a thread.
 Worktrees separate working files; changes still need review before merging.
 
 The command palette, Cmd+K or Ctrl+K, searches thread titles and full thread text
 in the current project.
+Cmd+F or Ctrl+F finds words inside the open thread.
 
 [Terminals](https://aiola.app/product/terminals) support split views and a canvas across projects.
 Every thread also has its own terminal.
