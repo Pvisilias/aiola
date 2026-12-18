@@ -6,6 +6,8 @@ One app to build, run and support your products; gives coding agents production 
 
 [aiola.app](https://aiola.app/) · [Download](https://aiola.app/download) · [Pricing](https://aiola.app/pricing) · [Docs](https://docs.aiola.app/) · [llms.txt](https://aiola.app/llms.txt)
 
+[Aiola is now free](https://aiola.app/blog/aiola-is-now-free): run all your coding agents in one app, free for 1 project with no card; Pro adds unlimited projects and the hosted tools.
+
 ## Why
 
 Coding agents can only fix what they can read.
@@ -36,7 +38,7 @@ Each project has its own workspace, and Central brings projects into one view.
   Overview revenue and previous-period revenue use the project's display currency and saved timezone. ChatGPT and Claude can display the MCP Apps panel.
 - [Usage](https://aiola.app/product/usage): Provider quotas and reset times, model visibility and your Analytics event allowance.
 
-Hosted Analytics, App Logs, Feedback and MCP are part of Pro.
+The desktop app is free with 1 project and no payment card; Pro adds unlimited projects and hosted Analytics, App Logs, Feedback, hosted MCP and hosted integrations.
 Usage shows the limits providers report, rather than spend in money.
 
 ## Run your agents
@@ -97,7 +99,7 @@ Optional push notifications use notification delivery services.
 Supported iPhones show agent progress in Live Activities.
 
 iPhone and iPad require iOS or iPadOS 16.4 or later.
-Creating automations, saved agents and skills stays in the desktop app.
+Creating automations and skills stays in the desktop app.
 
 See [Aiola for Mobile](https://aiola.app/aiola-for-mobile),
 [Aiola for iPhone and iPad](https://aiola.app/aiola-for-ios) and
@@ -105,7 +107,7 @@ See [Aiola for Mobile](https://aiola.app/aiola-for-mobile),
 
 ## Install
 
-Download the desktop app for your machine:
+Download the free desktop app for your machine. Every signed-in account gets the app free with 1 project and no payment card; existing projects are never locked:
 
 - [macOS 12+ on Apple Silicon](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-arm64.dmg)
 - [macOS 12+ on Intel](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-x64.dmg)
@@ -120,7 +122,7 @@ The [documentation](https://docs.aiola.app/) covers setup.
 
 ## Pricing
 
-Free download. Pro starts at $24/month for 100k analytics events and adds hosted services for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback and hosted MCP. GUI Lifetime is a one-time payment for the full local desktop app (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, Notebook plans, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services. See [Pricing](https://aiola.app/pricing).
+Run all your coding agents in one app, free. The desktop app is free for every signed-in account with 1 project and no payment card; existing projects are never locked. Free includes the whole local desktop app (all five CLI providers on your own subscriptions, threads, terminals, Repo and GitHub, tasks, automations, skills, local plugins, Notebook plans, calendar and workspaces) and the phone and tablet app. Pro starts at $24/month for 100k analytics events and adds unlimited projects plus hosted tools for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback, hosted MCP and hosted integrations (Stripe, Google Search Console, Bing Webmaster Tools). Pro checkout uses Stripe with a card and the existing 7-day trial is available to eligible accounts. GUI Lifetime is a one-time payment for the full local desktop app with unlimited projects (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, Notebook plans, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services; Lifetime owners can add Pro. See [Pricing](https://aiola.app/pricing).
 
 ## When Aiola is not the right fit
 

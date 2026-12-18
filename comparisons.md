@@ -2,6 +2,8 @@
 
 Compare coding agents, editors and product tools on the [live comparisons hub](https://aiola.app/comparisons).
 
+Run all your coding agents in one app, free for every signed-in account with 1 project and no payment card; Pro adds unlimited projects and the hosted tools.
+
 Facts checked against official sources on 2026-11-12; the live pages have the evidence.
 
 - [Aiola vs Claude Code](https://aiola.app/comparisons/claude): Aiola runs Claude Code next to errors, feedback and GitHub. See what the Claude desktop app covers.
@@ -24,4 +26,4 @@ Facts checked against official sources on 2026-11-12; the live pages have the ev
 - [Plausible Analytics alternative](https://aiola.app/alternatives/plausible): Aiola Analytics sits beside coding agents, errors and feedback. Plausible is stronger for cookieless, EU-hosted analytics.
 - [Google Analytics 4 alternative](https://aiola.app/alternatives/google-analytics): Aiola Analytics sits beside coding agents, errors and feedback. Google Analytics 4 is stronger for advertising data.
 
-Aiola Analytics includes refund and engagement metric charts, five-year event retention, server-side crawler tracking and hosted MCP access.
+Hosted Aiola Analytics, part of Pro, includes refund and engagement metric charts, five-year event retention, server-side crawler tracking and hosted MCP access.

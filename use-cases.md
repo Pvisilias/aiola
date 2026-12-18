@@ -1,6 +1,6 @@
 # Aiola use cases
 
-Ways coding agents use project context in Aiola. Browse the [live use-case hub](https://aiola.app/use-cases).
+Ways coding agents use project context in Aiola. Run all your coding agents in one app, free for every signed-in account with 1 project and no payment card; Pro adds unlimited projects and the hosted tools. Browse the [live use-case hub](https://aiola.app/use-cases).
 
 - [One app for coding agents, analytics and errors](https://aiola.app/use-cases/one-app-instead-of-many): Coding agents get errors, customer reports and project tasks directly in Aiola. Skip copying context across separate tools for each product you build and run.
 - [Claude, Codex and Grok Build (formerly Cursor) subscriptions in one app](https://aiola.app/use-cases/multiple-ai-providers): Give coding agents the same task and project context across five providers. Skip repeated setup while comparing their work in the same Aiola workspace.
@@ -27,5 +27,5 @@ Ways coding agents use project context in Aiola. Browse the [live use-case hub](
 - [Product data in ChatGPT, Claude and Grok Build](https://aiola.app/use-cases/product-data-in-chatgpt-and-claude): Ask ChatGPT, Claude or Grok Build about your traffic, revenue, search keywords, errors and feedback. One OAuth connection covers every project in Aiola.
 - [Mobile app errors and feedback your agents can fix](https://aiola.app/use-cases/mobile-app-developers): Send errors and user reports from your Swift, Kotlin or React Native app over HTTP. A coding agent reads each one in Aiola and proposes the fix.
 - [Decide what to build next, then hand it to an agent](https://aiola.app/use-cases/product-managers): Compare feature requests, bug reports, errors and usage in one app. Turn the item you choose into a task with its own coding agent and a pull request.
-- [Custom coding agents with skills and MCP tools](https://aiola.app/use-cases/custom-agents-skills-and-mcp): Save coding agents with instructions, memory and skills, and give each workspace its own MCP servers. Every repeat job starts with the right tools.
+- [Custom coding agents with skills and MCP tools](https://aiola.app/use-cases/custom-agents-skills-and-mcp) (deprecated): Custom agents are retired in the app; use threads with Skills, Tasks and Automations instead.
 - [Launch day: live traffic, errors and fast fixes](https://aiola.app/use-cases/launch-day): Watch live visitors on launch day, catch new errors and read the first user reports. Hand each problem to a coding agent and review the fix that hour.
