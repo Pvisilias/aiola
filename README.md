@@ -107,7 +107,7 @@ See [Aiola for Mobile](https://aiola.app/aiola-for-mobile),
 
 ## Install
 
-Download the free desktop app for your machine. Every signed-in account gets the app free with 1 project and no payment card; existing projects are never locked:
+Download the free desktop app for your machine. Every signed-in account gets the app free with 1 project and no payment card:
 
 - [macOS 12+ on Apple Silicon](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-arm64.dmg)
 - [macOS 12+ on Intel](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-x64.dmg)
@@ -122,7 +122,7 @@ The [documentation](https://docs.aiola.app/) covers setup.
 
 ## Pricing
 
-Run all your coding agents in one app, free. The desktop app is free for every signed-in account with 1 project and no payment card; existing projects are never locked. Free includes the whole local desktop app (all five CLI providers on your own subscriptions, threads, terminals, Repo and GitHub, tasks, automations, skills, local plugins, Notebook plans, calendar and workspaces) and the phone and tablet app. Pro starts at $24/month for 100k analytics events and adds unlimited projects plus hosted tools for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback, hosted MCP and hosted integrations (Stripe, Google Search Console, Bing Webmaster Tools). Pro checkout uses Stripe with a card and the existing 7-day trial is available to eligible accounts. GUI Lifetime is a one-time payment for the full local desktop app with unlimited projects (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, Notebook plans, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services; Lifetime owners can add Pro. See [Pricing](https://aiola.app/pricing).
+Run all your coding agents in one app, free. The desktop app is free for every signed-in account with 1 project and no payment card; extra projects, for example after Pro ends, are kept and unlock on upgrade. Free includes the whole local desktop app (all five CLI providers on your own subscriptions, threads, terminals, Repo and GitHub, tasks, automations, skills, local plugins, Notebook plans, calendar and workspaces) and the phone and tablet app. Pro starts at $24/month for 100k analytics events and adds unlimited projects plus hosted tools for each project: website and AI crawler analytics, Google and Bing search keywords, Stripe revenue, App Logs, user feedback, hosted MCP and hosted integrations (Stripe, Google Search Console, Bing Webmaster Tools). Pro checkout uses Stripe with a card and the existing 7-day trial is available to eligible accounts. GUI Lifetime is a one-time payment for the full local desktop app with unlimited projects (all five CLIs, the phone and tablet app, threads, tasks, GitHub, terminals, Notebook plans, calendar and local automations), starting at $49 for the first 10 customers, then $89 for the next 30 and $129 after that; checkout confirms the current price. GUI Lifetime does not include hosted services; Lifetime owners can add Pro. See [Pricing](https://aiola.app/pricing).
 
 ## When Aiola is not the right fit
 
