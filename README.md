@@ -59,9 +59,13 @@ Grok Build and Antigravity sign in inside Aiola, in Central Settings under Provi
 Claude Code, Codex and OpenCode sign in through their own CLI.
 
 [Threads](https://aiola.app/product/threads) keep the agent conversation, context and changes together.
+Group your agents’ threads with **Organize chats → New section** beside Recents. Use **Collapse all sections** in a workspace or **Collapse all** in Central. **Archive all** in a custom group archives only unpinned chats matching your filter. In **Archived threads**, choose **Select** to unarchive several together.
+
 Run threads side by side in Split or Canvas, with terminals and diffs beside them.
 The side panel opens Review, Files, Browser, Terminal, Repo, App Logs, Feedback, Notebook and Tasks as tabs beside every thread.
 Drag an error, report, issue, pull request, task or plan onto the chat, or click Add to chat, and your agent gets the details.
+Ask a side question without stopping your agent. Side chat opens beside the thread and already knows the conversation and project.
+Use the iOS Simulator or Android emulator beside your threads and send the screen to your agent in one click. In Settings → Simulators, you can let agents open a device and take screenshots themselves. The iOS Simulator needs a Mac with Xcode. The Android emulator needs Android Studio on Mac or Windows.
 Choose a local copy or a Git worktree for a thread.
 Worktrees separate working files; changes still need review before merging.
 
@@ -69,7 +73,7 @@ The command palette, Cmd+K or Ctrl+K, searches thread titles and full thread tex
 in the current project.
 Cmd+F or Ctrl+F finds words inside the open thread.
 
-[Terminals](https://aiola.app/product/terminals) support split views and a canvas across projects.
+Terminals is now [Canvas](https://aiola.app/product/terminals). Open **More → Canvas** to see your agents’ chats beside terminals and browser previews across projects.
 Every thread also has its own terminal.
 
 Aiola sits beside your editor. Your repositories and agent processes stay on your desktop.
@@ -91,6 +95,9 @@ From your phone or tablet you can:
 - Review and merge pull requests, and move tasks on the board.
 - Use terminals, preview your dev server, review diffs, commit and push.
 - Write and edit Notebook plans, and see Calendar and Automations.
+- Group threads on either device. Group names, order and membership sync with desktop.
+- Open a device in a desktop thread, then choose **Simulator** in the same thread on your phone or tablet to view and tap the screen.
+- Use five Home Screen widgets to follow your agents or start a thread by voice, photo or camera. See which threads need you, what agents are doing, remaining provider limits, visitors, AI-bot crawls and revenue. On iPhone and iPad, add Lock Screen widgets and check Analytics and Provider limits in StandBy where supported.
 
 The desktop must stay on and awake.
 The paired device connects directly over LAN or Tailscale.
