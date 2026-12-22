@@ -9,7 +9,7 @@ copyleft or source-disclosure obligations on Aiola.
 
 ## T3 Code — MIT
 
-During development, the T3 Code project (by T3 Tools Inc.) was used as a reference for improving the speed and optimization of Aiola's terminals and threads. The mobile terminal module includes portions based on T3 Code's MIT-licensed terminal module; its notice is in apps/mobile/modules/aiola-terminal/THIRD_PARTY_NOTICES.md.
+During development, the T3 Code project (by T3 Tools Inc.) was used as a reference for improving the speed and optimization of Aiola's terminals and threads, and for Aiola's in-app device viewer (device hub). The device hub includes portions based on T3 Code's MIT-licensed device hub code. The mobile terminal and preview tunnel modules include portions based on T3 Code's MIT-licensed terminal and preview-tunnel Expo modules; their notices are at the end of this file.
 
 ```
 MIT License
@@ -1594,3 +1594,36 @@ artifacts in sync when updating the repository-root `native/libghostty-vt`.
 - Source: https://github.com/romkatv/powerlevel10k-media (Meslo LG patched with Nerd Fonts glyphs)
 - Upstream: Meslo LG by André Berg (customization of Apple's Menlo), Nerd Fonts patcher
 - License: Apache License 2.0
+
+---
+
+## Mobile preview tunnel module notices
+
+### T3 Code mobile preview tunnel module
+
+The Swift and Kotlin sources in this module are derived from the `t3-preview-tunnel` Expo
+module in the T3 Code project, used under the MIT license.
+
+```
+MIT License
+
+Copyright (c) 2026 T3 Tools Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
