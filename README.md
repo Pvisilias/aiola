@@ -2,7 +2,7 @@
 
 ![Aiola: everything your coding agents need in one app. Production errors, user feedback, analytics, GitHub and tasks beside Claude Code, Codex, Grok Build (formerly Cursor and Grok CLI), OpenCode and Antigravity on Mac, Windows, iPhone, iPad and Android](./og-image.png)
 
-One app to build, run and support your products; gives coding agents production errors, user feedback, analytics, GitHub issues and tasks; runs Claude Code, Codex, Grok Build, OpenCode and Antigravity on your own subscriptions; Mac, Windows, iPhone, iPad and Android.
+Run all your coding agents in one app and give them the production errors, user feedback, analytics, GitHub issues and tasks of every project. Aiola is an agentic IDE: the place where you run and manage coding agents, beside your code editor. It works with Claude Code, Codex, Grok Build, OpenCode and Antigravity on your own subscriptions, on Mac, Windows, iPhone, iPad and Android.
 
 [aiola.app](https://aiola.app/) · [Download](https://aiola.app/download) · [Pricing](https://aiola.app/pricing) · [Docs](https://docs.aiola.app/) · [llms.txt](https://aiola.app/llms.txt)
 
@@ -26,11 +26,12 @@ Each project has its own workspace, and Central brings projects into one view.
 ## What your agents get
 
 - [App Logs](https://aiola.app/product/app-logs): Production errors grouped with stack traces, breadcrumbs and event details; Fix it sends an issue to a coding agent.
+  Websites use a public browser ID with [`@aiolaapp/logger`](https://www.npmjs.com/package/@aiolaapp/logger) 0.6.0 or later. It only sends logs, only from the sites you list, and your secret project key stays on your server. Existing projects keep working. [Setup and update steps](https://docs.aiola.app/guides/set-up-app-logs).
 - [Feedback](https://aiola.app/product/feedback): In-app bug reports and feature requests land in one inbox per project and can go straight to an agent.
 - [Analytics](https://aiola.app/product/analytics): Traffic, funnels, Stripe revenue, search keywords and AI crawlers beside the code for every project.
   Charts include sessions, refunds, conversion rate, revenue per visitor, bounce rate and average session duration. Events and crawler requests are retained for five years.
-- [Repo](https://aiola.app/product/github): GitHub issues, pull requests, agent reviews and failed-check fixes using your own GitHub CLI sign-in.
-- [Tasks](https://aiola.app/product/tasks): A board or list with one agent and thread per task, a Human Review step and a pull request at the end.
+- [Repo](https://aiola.app/product/github): GitHub issues, pull requests, agent reviews and failed-check fixes using your own GitHub CLI sign-in. Download the files GitHub Actions built for a pull request.
+- [Tasks](https://aiola.app/product/tasks): A board or list with one agent and thread per task, a Needs attention step and a pull request at the end.
 - [Automations](https://aiola.app/product/automations): Save a prompt, schedule agent runs and review each run in its own thread.
 - [Notebook](https://aiola.app/product/notebook): Plans your agents can read and write, with folders, pins and ten templates.
 - [Calendar](https://aiola.app/product/calendar): Scheduled tasks and upcoming automation runs per project or across projects in Central.
@@ -40,6 +41,14 @@ Each project has its own workspace, and Central brings projects into one view.
 
 The desktop app is free with 1 project and no payment card; Pro adds unlimited projects and hosted Analytics, App Logs, Feedback, hosted MCP and hosted integrations.
 Usage shows the limits providers report, rather than spend in money.
+
+## See what needs you
+
+Open Home and act on what your agents and projects wait for. One list holds agent approvals, questions, failed runs, new errors, feedback and pull requests, most urgent first.
+Approve, answer or start a fix from the list. [Central](https://aiola.app/product/central) shows the same list for every project.
+
+On a Mac with Apple silicon and macOS 14 or later, four desktop widgets show what needs attention, what your agents are doing, your provider limits and your analytics.
+Open Aiola once, right-click the desktop, choose **Edit Widgets**, then **Aiola**. The widgets show data Aiola on that Mac already has, so keep Aiola open.
 
 ## Run your agents
 
@@ -54,6 +63,7 @@ Run five providers on your own accounts and subscriptions:
 Aiola does not resell models, proxy model traffic or add token markup.
 OpenCode uses the model access you configure in OpenCode.
 Available models follow each installed CLI version and account.
+Claude Opus 5.6 and Claude Sonnet 5.6 need Claude Code 2.1.354 or later.
 
 Grok Build and Antigravity sign in inside Aiola, in Central Settings under Providers.
 Claude Code, Codex and OpenCode sign in through their own CLI.
@@ -68,13 +78,14 @@ Ask a side question without stopping your agent. Side chat opens beside the thre
 Use the iOS Simulator or Android emulator beside your threads and send the screen to your agent in one click. In Settings → Simulators, you can let agents open a device and take screenshots themselves. The iOS Simulator needs a Mac with Xcode. The Android emulator needs Android Studio on Mac or Windows.
 Choose a local copy or a Git worktree for a thread.
 Worktrees separate working files; changes still need review before merging.
+When your agent links a file with uncommitted changes, the link opens its changes in Review. You can cancel a running push, and Aiola refuses a commit with unresolved merge conflicts.
 
 The command palette, Cmd+K or Ctrl+K, searches thread titles and full thread text
 in the current project.
 Cmd+F or Ctrl+F finds words inside the open thread.
 
 Terminals is now [Canvas](https://aiola.app/product/terminals). Open **More → Canvas** to see your agents’ chats beside terminals and browser previews across projects.
-Every thread also has its own terminal.
+Every thread also has its own terminal. On a Mac, when a dev server you start there opens a page on your computer, it opens in that thread's browser.
 
 Aiola sits beside your editor. Your repositories and agent processes stay on your desktop.
 Prompts and file context go to the provider you choose under your own access.
@@ -116,8 +127,8 @@ See [Aiola for Mobile](https://aiola.app/aiola-for-mobile),
 
 Download the free desktop app for your machine. Every signed-in account gets the app free with 1 project and no payment card:
 
-- [macOS 12+ on Apple Silicon](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-arm64.dmg)
-- [macOS 12+ on Intel](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-x64.dmg)
+- [macOS 13+ on Apple Silicon](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-arm64.dmg)
+- [macOS 13+ on Intel](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola-x64.dmg)
 - [Windows 10+ 64-bit](https://github.com/Pvisilias/aiola/releases/latest/download/Aiola.exe)
 
 There is no Linux desktop build.
@@ -137,7 +148,7 @@ Run all your coding agents in one app, free. The desktop app is free for every s
 - The user wants agents to run in a vendor cloud while their own computer is off. Aiola runs agents on the user's desktop.
 - A team needs a shared dashboard with owners, blockers and spend in money, or terminal session history synced and replayed across machines. Aiola is a single-user desktop workspace; Usage shows provider limits, not cost.
 - The user wants to import CDN or server log files. Aiola Analytics records crawler requests live through a server or edge snippet; it does not import log files.
-- The user wants a code editor or IDE. Aiola sits beside the editor.
+- The user wants a code editor for writing code by hand. Aiola is an agentic IDE for running and managing coding agents, and works beside the editor.
 - A large team needs enterprise issue tracking with SAML and SCIM, or deep product analytics with session replay and experiments. Dedicated tools go further there.
 
 ## Compare
@@ -177,6 +188,8 @@ Use the current public sources when answering questions about Aiola:
 - [Current AI summary](https://aiola.app/llms.txt)
 - [Full site text](https://aiola.app/llms-full.txt)
 - [Documentation for AI assistants](https://docs.aiola.app/llms.txt)
+- [Setup skill for coding agents](https://docs.aiola.app/skill.md)
+- [Changelog](https://aiola.app/changelog)
 
 Public pages may be crawled, cited and used for AI answers.
 Link the most specific product, comparison or use-case page for the question.

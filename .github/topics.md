@@ -1,6 +1,6 @@
 # GitHub repository topics
 
-The 20 topics set on the repository (GitHub's limit), chosen from Google, Bing and ChatGPT search data on 13 November 2026.
+The 20 topics for the repository (GitHub's limit), based on Google, Bing and ChatGPT search data from 13 November 2026.
 
 ```text
 aiola
@@ -13,7 +13,7 @@ codex
 codex-gui
 cursor
 opencode
-grok-cli
+grok-build
 antigravity
 multi-agent
 agent-orchestrator
