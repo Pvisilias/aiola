@@ -48,7 +48,7 @@ Open Home and act on what your agents and projects wait for. One list holds agen
 Approve, answer or start a fix from the list. [Central](https://aiola.app/product/central) shows the same list for every project.
 
 On a Mac with Apple silicon and macOS 14 or later, four desktop widgets show what needs attention, what your agents are doing, your provider limits and your analytics.
-Open Aiola once, right-click the desktop, choose **Edit Widgets**, then **Aiola**. The widgets show data Aiola on that Mac already has, so keep Aiola open.
+Open Aiola once, right-click the desktop, choose **Edit Widgets**, then **Aiola**. The widgets update by themselves while Aiola is open and your Mac is in use. Analytics and Provider limits show the time of their numbers.
 
 ## Run your agents
 
