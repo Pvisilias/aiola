@@ -25,11 +25,13 @@ user-feedback
 web-analytics
 ```
 
-These topics describe how people use Aiola:
+Build, run and support your products with AI agents in one agentic IDE. These examples cover desktop 2.7.0 and phone and tablet 1.4.1.
 
-- Run Claude Code, Codex, Grok Build (formerly Cursor and Grok CLI), OpenCode and Antigravity on their own accounts.
-- Give coding agents production errors, user feedback and website analytics.
-- Track AI crawlers beside traffic, funnels, Stripe revenue and search keywords.
-- Run agents across projects with tasks, worktrees and scheduled automations.
-- Use hosted MCP to read project data from compatible assistants.
-- Keep agents moving from a phone or tablet connected to the desktop.
+- Build, run and support your products with Claude Code, Codex, Grok Build, OpenCode and Antigravity on your own subscriptions.
+- Open Chats for threads from every project. Turn on one bot per unlocked local project and a Central bot for all of them with Pro or an active trial. Ask what needs you, start agents and review their results.
+- See the week’s local work on Home on every plan. Answer agents, edit tasks and follow worktrees and scheduled automations across projects.
+- Give agents production errors, feedback, website analytics and App Analytics with Pro. Track AI crawlers beside traffic, funnels, Stripe revenue and search keywords.
+- Use Desktop MCP for local work and the 16 hosted MCP tools for online project data and saved reports. Both need Pro.
+- Keep agents moving from a phone or tablet while your computer is awake and reachable with Aiola running.
+
+Free includes one open project. You can open unlimited projects on Pro and GUI Lifetime. The bot and both Aiola MCP connections need Pro or an active trial. GUI Lifetime keeps offline access to the local app even with Pro.
