@@ -25,7 +25,7 @@ user-feedback
 web-analytics
 ```
 
-Build, run and support your products with AI agents in one agentic IDE. These examples cover desktop 2.7.0 and phone and tablet 1.4.1.
+Build, run and support your products with AI agents in one agentic IDE. These examples cover desktop 2.7.5 and phone and tablet 1.4.1 or later.
 
 - Build, run and support your products with Claude Code, Codex, Grok Build, OpenCode and Antigravity on your own subscriptions.
 - Open Chats for threads from every project. Turn on one bot per unlocked local project and a Central bot for all of them with Pro or an active trial. Ask what needs you, start agents and review their results.

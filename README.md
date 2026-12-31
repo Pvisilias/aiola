@@ -6,7 +6,7 @@ Run all your coding agents in one app and give them the production errors, user 
 
 Ask your bot “What needs me?” It tells you what broke, what customers want and what your agents are waiting for. It puts agents to work and shows you the results. You decide what goes live. Bots need Pro or an active trial.
 
-This guide covers Aiola **2.7.0** on desktop.
+This guide covers Aiola **2.7.5** on desktop.
 
 [aiola.app](https://aiola.app/) · [Download](https://aiola.app/download) · [Pricing](https://aiola.app/pricing) · [Docs](https://docs.aiola.app/) · [llms.txt](https://aiola.app/llms.txt)
 
@@ -36,7 +36,7 @@ Chats brings every project’s conversations together on one page. If you use bo
 ## What your agents get
 
 - [App Logs](https://aiola.app/product/app-logs): Production errors grouped with stack traces, breadcrumbs and event details; Fix it sends an issue to a coding agent.
-  Websites use a public App Logs website key with [`@aiolaapp/logger`](https://www.npmjs.com/package/@aiolaapp/logger) 0.6.0 or later (current version 0.7.0). It only sends logs, only from the sites you list, and your secret project key stays on your server. Existing projects keep working. [Setup and update steps](https://docs.aiola.app/guides/set-up-app-logs).
+  Websites use a public App Logs website key with [`@aiolaapp/logger`](https://www.npmjs.com/package/@aiolaapp/logger) 0.6.0 or later (current version 0.7.1). It only sends logs, only from the sites you list, and your secret project key stays on your server. Existing projects keep working. [Setup and update steps](https://docs.aiola.app/guides/set-up-app-logs).
 - [Feedback](https://aiola.app/product/feedback): In-app bug reports and feature requests land in one inbox per project and can go straight to an agent.
 - [Analytics](https://aiola.app/product/analytics): Traffic, funnels, Stripe revenue, search keywords and AI crawlers beside the code for every project.
   Charts include sessions, refunds, conversion rate, revenue per visitor, bounce rate and average session duration. Events and crawler requests are retained for five years.
@@ -79,7 +79,7 @@ On phones and tablets, Aiola opens on Home. The menu lists Home, Chats, Canvas, 
 
 - **Ask what needs you.** One answer instead of ten tabs.
 - **Tell it what you want done.** It chooses an agent, starts the work and shows you the result. One agent can plan, another build and a third check the work.
-- **Answer in the same chat.** Bots and their agents read ordinary files in their own project without asking. Before changing files or running other commands they ask, and the card shows the exact command. You choose **Allow once** or **Reject**. Approvals stay with you. The bot always asks before creating automations, scheduling work, changing instructions or deleting anything. Your pet shows what’s happening while the bot works. Read the reply in chat. Click the bot’s name to open Settings, Activity and Needs you beside the chat. Activity lists steps, results and files, and you can search the files. If a check fails, the bot waits and shows Continue. If a job fails, choose Try again beside the message. Each request has its own card. If one is out of view, click the count above the message box to answer in the panel on the right.
+- **Answer in the same chat.** Bots and their agents read ordinary files in their own project without asking. Before changing files or running other commands they ask, unless you give the bot Full access, and the card shows the exact command. You choose **Allow once** or **Reject**. Approvals stay with you. The bot always asks before creating automations, scheduling work, changing instructions or deleting anything. Your pet shows what’s happening while the bot works. Read the reply in chat. Click the bot’s name to open Settings, Activity and Needs you beside the chat. Activity lists steps, results and files, and you can search the files. If a check fails, the bot waits and shows Continue. If a job fails, choose Try again beside the message. Each request has its own card. If one is out of view, click the count above the message box to answer in the panel on the right.
 - **Let it start fixes.** Choose which problems it may start on by itself.
 - **Take it with you.** The same chat is on your phone and tablet.
 
@@ -137,7 +137,7 @@ Read [Own your data](https://aiola.app/own-your-data) for the data boundaries.
 
 ## Phone and tablet
 
-Use Aiola 1.4.1 as a remote for desktop 2.7.0.
+Use Aiola 1.4.1 or later as a remote for desktop 2.7.5.
 
 - iPhone, iPad and iPhone Duo: [App Store](https://apps.apple.com/app/aiola-remote-ai-coding-agents/id6814837685).
 - Android phones, tablets and foldables: [Google Play](https://play.google.com/store/apps/details?id=app.aiola.mobile).
@@ -173,9 +173,9 @@ See [Aiola for Mobile](https://aiola.app/aiola-for-mobile),
 
 Open [Settings → Keys](https://docs.aiola.app/core-features/api-key). The **Website analytics key**, **App Logs website key** and **App analytics key** are public. Keep the **Project key**, **Crawler verification key** and **App analytics server key** on your server.
 
-App Logs setup looks for the local port your website uses. Check Allowed websites for the exact address. For browser errors, use the App Logs website key with [`@aiolaapp/logger`](https://www.npmjs.com/package/@aiolaapp/logger) 0.6.0 or later (current version 0.7.0). It only sends logs from sites you list. Existing Project key integrations keep working. See [setup and update steps](https://docs.aiola.app/guides/set-up-app-logs).
+App Logs setup looks for the local port your website uses. Check Allowed websites for the exact address. For browser errors, use the App Logs website key with [`@aiolaapp/logger`](https://www.npmjs.com/package/@aiolaapp/logger) 0.6.0 or later (current version 0.7.1). It only sends logs from sites you list. Existing Project key integrations keep working. See [setup and update steps](https://docs.aiola.app/guides/set-up-app-logs).
 
-For app events, use [`@aiolaapp/analytics`](https://www.npmjs.com/package/@aiolaapp/analytics) 0.1.1 with web apps, Electron, Expo, React Native, Node or Bun. Swift, Kotlin and other languages can send events over HTTP.
+For app events, use [`@aiolaapp/analytics`](https://www.npmjs.com/package/@aiolaapp/analytics) 0.1.2 with web apps, Electron, Expo, React Native, Node or Bun. Swift, Kotlin and other languages can send events over HTTP.
 
 ## Install
 

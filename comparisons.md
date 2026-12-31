@@ -12,7 +12,7 @@ All projects share one Canvas. Put threads, terminals and browsers side by side.
 
 Sign in for one open project on Free with no card. GUI Lifetime unlocks unlimited local projects for one payment. After you sign in online to activate GUI Lifetime, you can use the local app offline, even if you upgrade. Online services and online AI providers still need a connection. You can open unlimited projects on monthly or yearly Pro. The bot, full reports, App Analytics, online tools and both Aiola MCP connections need Pro or an active trial.
 
-Facts checked against official sources on 2026-11-12; the live pages have the evidence.
+Facts checked against official sources on 2026-11-12, Grok Build on 2026-12-31; the live pages have the evidence.
 
 - [Aiola vs Claude Code](https://aiola.app/comparisons/claude): Aiola runs Claude Code next to errors, feedback and GitHub. See what the Claude desktop app covers.
 - [Aiola vs Codex](https://aiola.app/comparisons/codex): Aiola runs Codex beside four other providers in one app. See what the Codex app covers.
