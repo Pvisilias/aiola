@@ -6,7 +6,7 @@ Run all your coding agents in one app and give them the production errors, user 
 
 Ask your bot “What needs me?” It tells you what broke, what customers want and what your agents are waiting for. It puts agents to work and shows you the results. You decide what goes live. Bots need Pro or an active trial.
 
-This guide covers Aiola **2.7.5** on desktop.
+This guide covers Aiola **2.8.0** on desktop.
 
 [aiola.app](https://aiola.app/) · [Download](https://aiola.app/download) · [Pricing](https://aiola.app/pricing) · [Docs](https://docs.aiola.app/) · [llms.txt](https://aiola.app/llms.txt)
 
@@ -79,7 +79,7 @@ On phones and tablets, Aiola opens on Home. The menu lists Home, Chats, Canvas, 
 
 - **Ask what needs you.** One answer instead of ten tabs.
 - **Tell it what you want done.** It chooses an agent, starts the work and shows you the result. One agent can plan, another build and a third check the work.
-- **Answer in the same chat.** Bots and their agents read ordinary files in their own project without asking. Before changing files or running other commands they ask, unless you give the bot Full access, and the card shows the exact command. You choose **Allow once** or **Reject**. Approvals stay with you. The bot always asks before creating automations, scheduling work, changing instructions or deleting anything. Your pet shows what’s happening while the bot works. Read the reply in chat. Click the bot’s name to open Settings, Activity and Needs you beside the chat. Activity lists steps, results and files, and you can search the files. If a check fails, the bot waits and shows Continue. If a job fails, choose Try again beside the message. Each request has its own card. If one is out of view, click the count above the message box to answer in the panel on the right.
+- **Answer in the same chat.** Bots and their agents read ordinary files in their own project without asking. Before changing files or running other commands they ask, unless you give the bot Full access, and the card shows the exact command. You choose **Allow once** or **Reject**. Approvals stay with you. The bot always asks before creating automations, scheduling work, changing instructions or deleting anything. Your pet shows what’s happening while the bot works. Read the reply in chat. Click the bot’s name to open Settings, Activity and Needs you beside the chat. Activity lists steps, results and files, and you can search the files. If a check fails, the bot waits and shows Continue. If a job fails, choose Try again beside the message. Each request has its own card and stays where it was asked when you write something else. When an agent asks you to approve a plan, choose **Approve**. If a card is out of view, click the count above the message box to answer in the panel on the right.
 - **Let it start fixes.** Choose which problems it may start on by itself.
 - **Take it with you.** The same chat is on your phone and tablet.
 
@@ -137,7 +137,7 @@ Read [Own your data](https://aiola.app/own-your-data) for the data boundaries.
 
 ## Phone and tablet
 
-Use Aiola 1.4.1 or later as a remote for desktop 2.7.5.
+Use Aiola 1.4.1 or later as a remote for desktop 2.8.0. To approve plans from your phone or tablet, use 1.4.3 or later.
 
 - iPhone, iPad and iPhone Duo: [App Store](https://apps.apple.com/app/aiola-remote-ai-coding-agents/id6814837685).
 - Android phones, tablets and foldables: [Google Play](https://play.google.com/store/apps/details?id=app.aiola.mobile).
